@@ -18,7 +18,7 @@ Below is a description of the set of required attributes, with the fixed length 
 |--------------|--------------------|------|---------------------------------------------------------------------------------|
 | message      | Length             | 3    | Length of the current frame                                                     |
 |              | Frame Version      | 3    | Version of the frame                                                            |
-|              | Frame Type.        | 1    | Frame Type: 0 = Incident Start, 1 = Incident, 2 = Incident End                  |
+|              | Frame Type         | 1    | Frame Type: 0 = Incident Start, 1 = Incident, 2 = Incident End                  |
 |              | Sequence           | 3    | Sequential number increased per transmitted frame, reset per incident. First sequence must be 000 |
 | device       | Manufacturer ID    | 4    | Manufacturer ID provided by DGT3.0 [Link to documentation](https://github.com/dgt30-eng/Use-case-1/wiki/Event)                                     |
 |              | SW Version         | 2    | Software version                                                             |
